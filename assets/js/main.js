@@ -5,39 +5,38 @@
   var SERVICES = [
     {
       id: 'zaeune', title: 'Zäune & Tore', cover: 'zaunwals.jpg',
-      text: 'Ihr Gartenzaun ist nicht nur eine Abgrenzung Ihres Grundstücks, sondern auch ein optischer Blickfang – optimal auf Ihr Anwesen abgestimmt. Gerne fertigen wir auch das passende Gartentor, ob Standardzaun oder individuelle Anfertigung.',
-      extra: 'Materialien: Stahl, Edelstahl, Cortenstahl, Alu, Lochblech und Glas – auf Wunsch auch weitere.',
+      text: 'Den Gartenzaun sieht man von der Straße aus als Erstes, deshalb stimmen wir ihn auf Haus und Garten ab und bauen das passende Tor gleich mit. Ob Standardzaun oder Einzelanfertigung: Am Anfang steht immer ein ausführliches Gespräch.',
+      extra: 'Wir arbeiten mit Stahl, Edelstahl, Cortenstahl, Alu, Lochblech und Glas, auf Wunsch auch mit anderen Materialien.',
       imgs: ['zaunwals.jpg', '20151002_110055.jpg', '20151210_100529.jpg', '20151210_162620.jpg']
     },
     {
       id: 'fenstergitter', title: 'Fenstergitter', cover: '1.jpg',
-      text: 'Fenstergitter bieten einen sehr effizienten Schutz gegen Einbrecher und Diebe und können nebenbei ein schöner Blickfang sein. Verschiedene Ausführungen und Muster passen wir optimal an Ihr Haus und Ihre Fassade an.',
+      text: 'Ein Fenstergitter hält Einbrecher wirksam ab und muss trotzdem nicht nach Gefängnis aussehen. Muster und Ausführung passen wir an Ihre Fassade an.',
       imgs: ['1.jpg', '2.jpg', '3.jpg', '016.jpg', '20151127_102409.jpg', 'img-20190827-wa0003.jpg', 'img-20190927-wa0000.jpg']
     },
     {
       id: 'gelaender', title: 'Geländer', cover: 'gelaender5.jpg',
-      text: 'Von individuellen Stiegengeländern im Innenbereich bis zu Brüstungs- und Balkongeländern im Außenbereich – aus Stahl oder Edelstahl, auf Wunsch kombiniert mit Glas, Lochblech, Funderplatten oder Holz.',
+      text: 'Für innen bauen wir Stiegengeländer, für außen Brüstungs- und Balkongeländer, jeweils aus Stahl oder Edelstahl. Wer möchte, kombiniert sie mit Glas, Lochblech, Funderplatten oder Holz.',
       imgs: ['gelaender5.jpg', 'gelaender6.jpg', 'gelaender1.jpg', 'gelaender2.jpg', 'gelaender4.jpg', 'ganzglas.jpg', 'gelnder40.jpg', 'gelnder60.jpg', 'gb4.jpg', '004.jpg', '025.jpg', '036.jpg', '20160421_191154.jpg', '20160421_191206.jpg', '20160920_151422.jpg', 'img-20190514-wa0005.jpg']
     },
     {
       id: 'balkone', title: 'Balkonanbau', cover: 'balkone1.jpg',
-      text: 'Anbaubalkone stehen auf eigenen Stützen auf einem Betonfundament. Jeder Balkonanbau ist ein zusätzlicher Raum in der Sonne und steigert den Wert Ihrer Immobilie. Durch die Vorfertigung in unserer Werkstatt sind die Montagezeiten kurz.',
+      text: 'Ein Anbaubalkon steht auf eigenen Stützen über einem Betonfundament. Sie gewinnen damit einen Platz in der Sonne, und das Haus gewinnt an Wert. Weil wir den Balkon in der Werkstatt vorfertigen, spielt das Wetter dabei keine Rolle und die Montage geht schnell.',
       imgs: ['balkone1.jpg', 'ba1.jpg', '20160719_115734.jpg']
     },
     {
       id: 'vordaecher', title: 'Überdachungen', cover: 'sommergarten.jpg',
-      text: 'Überdachungen sind nicht nur ein Blickfang, sondern auch ein Schutz vor Wind und Wetter – und das nicht nur im Eingangsbereich: Vordächer, Terrassenüberdachungen und Sommergärten.',
+      text: 'Ein Vordach hält Regen und Wind vom Eingang fern, eine Überdachung schützt den Sitzplatz auf der Terrasse. In der Galerie finden Sie beides, dazu einen Sommergarten.',
       imgs: ['sommergarten.jpg', 'vordachkaigasse.jpg', 'vordachverzinkt.jpg', 'h1.jpg', 't1.jpg', 'v1.jpg', 'v2.jpg', '20161021_161108.jpg']
     },
     {
       id: 'carport', title: 'Carport', cover: 'c5.jpg',
-      text: 'Ein Stahlcarport ist eine elegante Konstruktion mit hoher Stabilität und Beständigkeit – eine echte Alternative zum traditionellen Holzcarport.',
-      list: ['Hohe Stabilität', 'Lange Beständigkeit', 'Komplett wartungsfrei', 'Fast jede Konstruktion realisierbar', 'Jedes Carport ein Unikat nach Kundenwunsch'],
+      text: 'Ein Carport aus Stahl ist stabiler und hält länger als einer aus Holz; streichen oder nachbehandeln müssen Sie ihn nicht. Fast jede Konstruktion lässt sich umsetzen, und jedes Carport bauen wir nach Ihren Vorgaben.',
       imgs: ['c5.jpg', 'c1.jpg', 'c2.jpg', 'c3.jpg', 'c4.jpg', 'c6.jpg', '20130906_124614.jpg']
     },
     {
       id: 'metalldesign', title: 'Metalldesign', cover: 'bad3.jpg',
-      text: 'Gerne fertigen wir für Sie individuelle Einzelstücke wie Couchtische, Esstische, Waschtische und andere Einrichtungsgegenstände – oder auch Ihren ganz persönlichen Gartengrill.',
+      text: 'Manchmal soll es kein Geländer sein, sondern ein Couchtisch, ein Esstisch oder ein Waschtisch fürs Bad. Solche Einzelstücke bauen wir gern; Ihren eigenen Gartengrill übrigens auch.',
       imgs: ['bad3.jpg', 'bad1.jpg', 'bad2.jpg', 'bad4.jpg', 'bad5.jpg', 'b1.jpg', '007.jpg', '109.jpg', 'img_3619.jpg', 'brunnen.jpg', 'brunnenb.jpg', 'img_20190901_192345.jpg', 'img_20190901_192458.jpg', 'roller.jpg']
     }
   ];
@@ -75,7 +74,7 @@
     var n = state.imgs.length;
     state.i = (i + n) % n;
     lbImg.src = state.imgs[state.i];
-    lbImg.alt = state.title + ' – Bild ' + (state.i + 1);
+    lbImg.alt = state.title + ', Bild ' + (state.i + 1);
     lb.querySelector('.lb-count').textContent = (state.i + 1) + ' / ' + n;
     [].forEach.call(lbThumbs.children, function (b, j) { b.classList.toggle('active', j === state.i); });
     var t = lbThumbs.children[state.i];
