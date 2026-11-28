@@ -7,22 +7,12 @@ Läuft auf **GitHub Pages**, ohne Build-Schritt und ohne Server-Code.
 
 | Datei | Inhalt |
 |---|---|
-| `index.html` | Startseite: Über uns, Leistungen mit Galerien, Angebote, Kontakt |
+| `index.html` | Startseite: Über uns, Leistungen mit Galerien, Angebote, Kontaktdaten |
 | `impressum.html` | Impressum |
 | `datenschutz.html` | Datenschutzerklärung |
 | `assets/css/style.css` | Design |
-| `assets/js/main.js` | Galerien, Menü, Kontaktformular |
+| `assets/js/main.js` | Galerien, Menü |
 | `assets/img/` | Logo und Referenzfotos (ein Ordner pro Leistung) |
-
-## Kontaktformular (Web3Forms)
-
-GitHub Pages kann kein PHP ausführen, daher verschickt das Formular die Nachrichten über
-[Web3Forms](https://web3forms.com) (kostenlos bis 250 Nachrichten/Monat).
-
-1. Auf web3forms.com die Empfängeradresse (z. B. `office@schlosserei-lechner.com`) eingeben
-   → der Zugangsschlüssel kommt per E-Mail.
-2. In `index.html` den Platzhalter `WEB3FORMS-ZUGANGSSCHLUESSEL` durch den Schlüssel ersetzen.
-3. Committen, pushen, eine Testnachricht schicken.
 
 ## Veröffentlichen
 

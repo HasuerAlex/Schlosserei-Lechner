@@ -113,7 +113,7 @@
         <div class="eyebrow">Aktuelle Angebote</div>
         <h2>Gut erhalten &amp; günstig</h2>
         <p class="lead">Wir bieten immer wieder günstig gut erhaltene, gebrauchte Artikel zum Kauf an. Interesse? Rufen Sie uns an oder schreiben Sie uns.</p>
-        <a class="btn btn-primary" href="#kontakt" data-subject="Anfrage zum Angebot: Fenstergitter">Zum Angebot anfragen</a>
+        <a class="btn btn-primary" href="#kontakt">Jetzt anfragen</a>
       </div>
       <figure class="offer-card reveal" style="margin:0">
         <img src="assets/img/angebote/img_3609.jpg" alt="Gebrauchtes Fenstergitter in Weiß" loading="lazy" width="1600" height="1067" data-lightbox-single>
@@ -130,7 +130,6 @@
         <h2>Sprechen Sie mit uns</h2>
         <p class="lead">Sie finden uns im Pidinger Ortsteil „Pidingerau“ direkt gegenüber vom Hagebaumarkt.</p>
       </div>
-      <div class="contact-grid">
         <div class="contact-info reveal">
           <a class="info-item" href="https://www.google.com/maps/search/?api=1&query=Ahornstra%C3%9Fe+31%2C+83451+Piding" target="_blank" rel="noopener">
             <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
@@ -149,81 +148,6 @@
             <span><small>Social Media</small><strong>Folgen Sie uns auf Facebook</strong></span>
           </a>
         </div>
-
-        <form class="form reveal" id="contact-form" action="https://api.web3forms.com/submit" method="post" novalidate>
-          <!-- Web3Forms: Zugangsschlüssel von https://web3forms.com hier eintragen -->
-          <input type="hidden" name="access_key" value="WEB3FORMS-ZUGANGSSCHLUESSEL">
-          <input type="hidden" name="subject" value="Neue Anfrage über die Webseite">
-          <input type="hidden" name="from_name" value="Webseite Schlosserei Lechner">
-          <input type="hidden" name="redirect" value="https://web3forms.com/success">
-          <h3>Kontaktformular</h3>
-          <p style="color:var(--paper-muted);margin-bottom:1.5rem">Felder mit <span class="req">*</span> sind Pflichtfelder.</p>
-          <div class="form-grid">
-            <fieldset class="field full">
-              <legend>Anrede</legend>
-              <div class="radios">
-                <label><input type="radio" name="anrede" value="Herr"><span>Herr</span></label>
-                <label><input type="radio" name="anrede" value="Frau"><span>Frau</span></label>
-              </div>
-            </fieldset>
-            <div class="field full">
-              <label for="f-name">Name <span class="req">*</span></label>
-              <input id="f-name" type="text" name="name" autocomplete="name" required minlength="3">
-              <span class="err"></span>
-            </div>
-            <div class="field">
-              <label for="f-strasse">Straße</label>
-              <input id="f-strasse" type="text" name="strasse" autocomplete="street-address">
-              <span class="err"></span>
-            </div>
-            <div class="field">
-              <label for="f-ort">PLZ, Ort</label>
-              <input id="f-ort" type="text" name="ort" autocomplete="address-level2">
-              <span class="err"></span>
-            </div>
-            <fieldset class="field full">
-              <legend>Bevorzugte Kontaktart <span class="req">*</span></legend>
-              <div class="radios">
-                <label><input type="radio" name="kontaktart" value="Telefon"><span>Telefon</span></label>
-                <label><input type="radio" name="kontaktart" value="E-Mail" checked><span>E-Mail</span></label>
-              </div>
-            </fieldset>
-            <div class="field">
-              <label for="f-telefon">Telefon <span class="req" data-req-for="Telefon" hidden>*</span></label>
-              <input id="f-telefon" type="tel" name="telefon" autocomplete="tel">
-              <span class="err"></span>
-            </div>
-            <div class="field">
-              <label for="f-email">E-Mail <span class="req" data-req-for="E-Mail">*</span></label>
-              <input id="f-email" type="email" name="email" autocomplete="email">
-              <span class="err"></span>
-            </div>
-            <div class="field full">
-              <label for="f-nachricht">Nachricht <span class="req">*</span></label>
-              <textarea id="f-nachricht" name="nachricht" required placeholder="Beschreiben Sie kurz Ihr Vorhaben – z. B. Geländer, Maße, Material …"></textarea>
-              <span class="err"></span>
-            </div>
-            <div class="hp" aria-hidden="true">
-              <label for="f-botcheck">Nicht ausfüllen</label>
-              <input id="f-botcheck" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off">
-            </div>
-            <div class="field full">
-              <label class="consent">
-                <input type="checkbox" name="datenschutz" value="1" required>
-                <span>Ich habe die <a href="datenschutz.html" target="_blank">Datenschutzerklärung</a> gelesen und bin mit der Verarbeitung meiner Angaben zur Bearbeitung meiner Anfrage einverstanden. <span class="req">*</span></span>
-              </label>
-              <span class="err"></span>
-            </div>
-          </div>
-          <div class="form-foot">
-            <small>Wir melden uns schnellstmöglich bei Ihnen.</small>
-            <button class="btn btn-primary" type="submit">Absenden
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
-            </button>
-          </div>
-          <div class="form-status" role="status" aria-live="polite"></div>
-        </form>
-      </div>
     </div>
   </section>
 </main>
